@@ -1,0 +1,6 @@
+{
+  "name": "Campus Ordering",
+  "description": "Pre-order food from Mai Josh Canteen, Library Kiosk, and Tuckshop at Harare Institute of Technology (HIT) and skip the queue.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Campus Ordering</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_menu">Menu</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_about">About</string>
+    <string name="cd_toggle_theme">Toggle dark mode</string>
+    <string name="cd_open_cart">Open cart</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_favorite_toggle">Toggle favourite</string>
+    <string name="cd_decrease_qty">Decrease quantity</string>
+    <string name="cd_increase_qty">Increase quantity</string>
+    <string name="cd_remove_item">Remove item</string>
+</resources>
